@@ -1,4 +1,3 @@
-# README.Md
 # Personal Portofolio
 -Nama   :Dadi Amri Kurnia
 -NIM    : 263040017

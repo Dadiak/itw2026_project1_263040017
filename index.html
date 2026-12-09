@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,7 @@
     <header>
         <nav class="navbar">
             <div class="logo">
-                <h1>My Portofolio</h1>
+                <h1>Dadi Amri Kurnia</h1>
             </div>
             <ul class="nav-menu">
                 <li><a href="#hero">Hero</a></li>
@@ -28,12 +28,9 @@
     <!-- HERO SECTION -->
     <section id="hero" class="section">
         <div class="text-content">
-            <p class="h2">Welcome to My Portfolio</p>
-            <h2>Hello i'm <span>DADI AMRI KURNIA</span></h2>
-
+            <h2 ><span>Tentang Saya</span></h2>
+              <a class="button" href="#projects">Lihat Projects saya</a>
             <p>Mahasiswa Teknik Informatika yang tertarik pada dunia teknologi, pemograman, dan pengembangan aplikasi digital</p>
-
-            <a href="#projects" class="btn">Explore My Work</a>
 
             <div class="hero-image">
                 <img src="img/hero-image.png" alt="Hero Image">
@@ -41,27 +38,27 @@
         </div>
     </section>
 
+<br>
     <!-- ABOUT SECTION -->
     <section id="about" class="section">
         <div class="about-content">
             <h2 class="about-me">About Me</h2>
-            <div class="about-image">
-                <img src="">
             </div>
             <div class="about-text">
                 <h3>Who i am </h3>
-                <p> Hallo! Saya Dadi Amri Kurnia, seoranng mahasiswa Teknik Informatika yang sedang menempuh  di bidang teknologi dan pengembangan perangkkat lunak.</p>
+                <p> Hallo! Saya Dadi Amri Kurnia, seoranng mahasiswa Teknik Informatika yang sedang menempuh  di bidang teknologi dan pengembangan perangkkat lunak
+                .</p>
 
-                <p>
-                    Saat ini saya terus mengembangkan kemampuan dalam HTML, CSS
-                </p>
+                <ul class="facts">
+                    <li><h3>Latar Belakang</h3><p>Pendidikana atau pengalaman singkat</p></li>
 
-                <p>
-                    Tujuan saya adalah terus meningkatkan kemampuan di bidang teknologii dan berkembang menjadi seorang Soffware Enginner.
-                </p>
-            </div>
+                    <li><h3>Hobi</h3><p>Beberapa hobi yang saya sukai</p></li>
+
+                    <li><h3>Tujuan</h3><p>Tujuan saya dalam bidang teknologi</p></li>
+                </ul>
         </div>
     </section>
+
 
     <!-- SKILLS SECTION -->
     <section id="skills" class="section">
@@ -95,111 +92,63 @@
     <!--PROJECTS SECTION-->
     <section id="projects" class="section">
         <h2 class="section-title">My <span>Projects</span></h2>
-
-        <p class="section-description">
-            Beberapa proyek yang telah saya kerjakan dan sedang saya kembangkan. 
-        </p>
-
-        <div class="projects-container">
-
-        <!-- Project Card 1 -->
-            <div class="project-card">
+        <div class="projects">
+            <article class="project">
                 <img src="img/project1.png" alt="Project 1">
-
-                <div class="project-card-content">
+                <div class="project-body">
                     <h3>Project 1</h3>
-                    <p>Deskripsi singkat tentang proyek 1.</p>
+                    <p>Deskripsi singkat tentang project 1.</p>
+                    <a href="https://example.com/project1" target="_blank">Lihat Project</a>
                 </div>
-            </div>
-            <!-- Project Card 2 -->
-            <div class="project-card">
+            </article>
+        </div>
+            <article class="project">
                 <img src="img/project2.png" alt="Project 2">
-                <div class="project-card-content">
+                <div class="project-body">
                     <h3>Project 2</h3>
-                    <p>Deskripsi singkat tentang proyek 2.</p>
+                    <p>Deskripsi singkat tentang project 2.</p>
+                    <a href="https://example.com/project2" target="_blank">Lihat Project</a>
                 </div>
-            </div>
-
-            <!-- Project Card 3 -->
-            <div class="project-card">
-                <img src="img/project3.png" alt="Project 3">
-                <h3>Project 3</h3>
-                <p>Deskripsi singkat tentang proyek 3.</p>
-            </div>
+            </article>
         </div>
 
+        <div class="projects">
+            <article class="project">
+                <img src="img/project3.png" alt="Project 3">
+                <div class="project-body">
+                    <h3>Project 3</h3>
+                    <p>Deskripsi singkat tentang project 3.</p>
+                    <a href="https://example.com/project3" target="_blank">Lihat Project</a>
+                </div>
+            </article>
     </section>
+
 
     <!-- CONTACT SECTION -->
     <section id="contact" class="section">
         <h2 class="section-title">
             Contact <span>Me</span>
         </h2>
+            <ul>
+                <li>
+                    <p>Whasthap:
+                        <a href="https://wa.me/6281234567890"target="_blank">089513509075</a>
+                    </p>
+                </li>
 
-        <p class="section-description">
-            Feel free to contact me for collaboration
-            or any interesting opportunities.
-        </p>
+                <li>
+                    <p>Email:
+                        <a href="mailto:dadiak29@gmail.com">Gmail
+                        </a>
+                    </p>
+                </li>
 
-        <div class="contact-container">
-
-            <form action="#" method="POST">
-
-                <input type="text"
-                       name="nama"
-                       placeholder="Nama Lengkap"
-                       required>
-
-                <input type="email"
-                       name="email"
-                       placeholder="Alamat Email"
-                       required>
-
-                <textarea name="pesan"
-                          placeholder="Tuliskan Pesan Anda"
-                          rows="6"
-                          required></textarea>
-
-                <button type="submit">
-                    Send Message
-                </button>
-
-            </form>
-
-
-            <div class="social-media">
-
-                <h3>Connect With Me</h3>
-
-                <p>Whasthap:
-                    <a href="https://wa.me/6281234567890"
-                       target="_blank">
-                        089513509075
-                    </a>
-
-                </p>
-
-                <p>Email:
-                    <a href="mailto:dadiak29@gmail.com">
-                        dadiak29@gmail.com
-                    </a>
-                </p>
-
-                <p>GitHub:
-                    <a href="https://github.com/"
-                       target="_blank">
-                        GitHub Profile
-                    </a>
-                </p>
-
-                <p>Instagram:
-                    <a href="https://instagram.com/"
-                       target="_blank">
-                        Instagram Profile
-                    </a>
-                </p>
-
-            </div>
+                <li>
+                    <p>Instagram:
+                        <a href="https://www.instagram.com/dadiamrikurnia?fqnt=ZnhsZnloM3IycTlo&utm_source=qr" target="_blank">instgram</a>
+                    </p>
+            </ul>
+        </div>
 
         </div>
     </section>
@@ -210,11 +159,10 @@
     <footer>
 
         <p>
-            © 2026 DADI.DEV.
-            All Rights Reserved.
+            © 2026 Dadi Amri Kurnia. All rights reserved.
         </p>
 
-        <p>Designed & Developed by Dadi Amri Kurnia</p>
+      
 
     </footer>
 
