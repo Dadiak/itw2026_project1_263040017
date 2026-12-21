@@ -19,30 +19,50 @@ body {
 
 img {
     display: block;
-    max-width: 70px;
+    max-width: 100%;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+:focus-visible {
+    outline: 3px solid var(--gray-700);
+    outline-offset: 3px;
+}
+
+.section {
+    padding: 100px 8% 90px;
+    max-width: 1200px;
+    margin: 0 auto;
 }
 
 
 /* NAVBAR */
-header {
-    width: 100%;
-    background: gray;
-    padding: 50px;
-}
 
-.navbar {
+header .navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
-    max-width: 100%;
-    box-sizing: border-box;
+    z-index: 1000;
     display: flex;
-    flex-wrap: wrap;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
+    background-color: #808080;
+    padding: 20px 60px;
+    box-sizing: border-box;
 }
 
-.logo h1 {
+
+header .logo h1 {
     font-size: 40px;
-    color: #f5f8f6;
+    color: #181918;
+    margin-bottom: 10px;
 }
 
 .nav-menu {
@@ -57,7 +77,7 @@ header {
 
 .nav-menu li a {
     position: relative;
-    color: white;
+    color: rgb(43, 36, 36);
     text-decoration: none;
     font-size: 18px;
     font-weight: bold;
@@ -80,12 +100,6 @@ header {
     transform: scaleX(1);
 }
 
-main .section {
-    max-width: 1000px;
-    padding: 75px 50px;
-
-}
-
 main .section .h1-content {
     color: #181918;
     font-size: 3.2em;
@@ -93,15 +107,6 @@ main .section .h1-content {
     text-shadow: 2px 2px 4px;
     margin-top: 20px;
 } 
-
-main .section .h2-content {
-    margin-bottom: 20px;
-}
-
-main .section  .p {
-    color: #4e4c4c;
-    margin-bottom: 25px;
-}
 
 main .section .button {
     display: inline-block;
@@ -112,7 +117,59 @@ main .section .button {
     border-radius: 20px;
     font-size: 0.9em;
     margin-top: 50px;
+}   
+
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 50px;
 }
+
+/* BAGIAN TEKS KIRI */
+.home-content {
+    flex: 1;
+}
+
+/* BAGIAN GAMBAR KANAN */
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* UKURAN GAMBAR */
+.hero-image img {
+    width: 550px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+.about-me {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.about-text {
+    max-width: 800px;
+    margin: auto;
+    background: #010101;
+    padding: 32px;
+    border: 1px solid #f5f8f6;
+    border-radius: 16px;
+} 
+
+    
+
+
+
+
+
+
+
 
 
 
