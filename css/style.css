@@ -216,19 +216,36 @@ header .logo h1 {
     box-shadow: var(--shadow-sm);
 }
 
+.about-text  h3 {
+    font-size: 1.3rem;
+    color: var(--gray-900);
+    margin-bottom: 8px;
+    text-align: center;
+}
 
+.about-text  p {
+    max-width: 760px;
+    margin: 0 auto 44px;
+    text-align: center;
+    font-size: 1.05rem; }
 
+.facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    align-items: stretch;
+}
 
-
-
-
-
-
-
-
-
-
-
+.facts li {
+    position: relative;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 34px 28px 30px;
+    overflow: hidden;
+    transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
+    background 0.35s var(--ease); 
+}
 
 
 
