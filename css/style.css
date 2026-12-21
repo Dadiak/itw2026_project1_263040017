@@ -1,3 +1,19 @@
+:root {
+    --white: #ffffff;
+    --gray-50: #f7f7f8;
+    --gray-100: #eeeff1;
+    --gray-200: #e0e2e5;
+    --gray-300: #c9ccd1;
+    --gray-500: #7b808a;
+    --gray-700: #3f434b;
+    --gray-900: #1f2226;
+
+    --radius: 18px;
+    --shadow-sm: 0 2px 8px rgba(31, 34, 38, 0.06);
+    --shadow-md: 0 12px 30px rgba(31, 34, 38, 0.12);
+    --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
 /* RESET  DAN DASAR */
 * {
     margin: 0;
@@ -44,25 +60,32 @@ ul {
 
 /* NAVBAR */
 
-header .navbar {
-    position: fixed;
+header {
+    position: sticky;
     top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1000;
+    z-index: 100;
+    background: rgba(234, 229, 229, 0.88);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid gray;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 8%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    background-color: #808080;
-    padding: 20px 60px;
-    box-sizing: border-box;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
 }
 
 
 header .logo h1 {
-    font-size: 40px;
-    color: #181918;
-    margin-bottom: 10px;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: gray;
+    letter-spacing: -0.3px;
 }
 
 .nav-menu {
@@ -100,69 +123,107 @@ header .logo h1 {
     transform: scaleX(1);
 }
 
-main .section .h1-content {
-    color: #181918;
-    font-size: 3.2em;
-    font-weight: 600;
-    text-shadow: 2px 2px 4px;
-    margin-top: 20px;
-} 
 
-main .section .button {
-    display: inline-block;
-    background-color: grey;
-    color: #f5f8f6;
-    padding: 6px 16px;
-    margin: 0.5px;
-    border-radius: 20px;
-    font-size: 0.9em;
-    margin-top: 50px;
-}   
+/* HERO SECTION */
 
 .home-container {
-    display: flex;
+     width: 100%;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
     align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-    padding: 50px;
+    gap: 60px;
 }
 
-/* BAGIAN TEKS KIRI */
 .home-content {
-    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
 }
 
 /* BAGIAN GAMBAR KANAN */
 .hero-image {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-self: center;
+    width: min(100%, 340px);
 }
 
-/* UKURAN GAMBAR */
 .hero-image img {
-    width: 550px;
-    height: auto;
-    object-fit: contain;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid var(--white);
+    background: var(--gray-100);
+    box-shadow: 0 0 0 2px var(--gray-300), var(--shadow-md);
 }
-
 
 .about-me {
     margin-bottom: 32px;
     text-align: center;
 }
 
-.about-text {
-    max-width: 800px;
-    margin: auto;
-    background: #010101;
-    padding: 32px;
-    border: 1px solid #f5f8f6;
-    border-radius: 16px;
-} 
+.h4-content  {
+    font-size: 1rem;
+    font-weight: 600;
+    color: gray;
+    padding: 6px 16px;
+    background: transparent;
+    border: 1px solid gray;
+    border-radius: 999px;
+    margin-bottom: 22px;
+}
 
-    
+.h1-content {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    color: rgb(10, 10, 10);
+    margin-bottom: 10px;
+}
+
+.h2-content {
+    font-size: 25px;
+    font-weight: 600;
+    color: var(--gray-500);
+    margin-bottom: 22px;
+}
+
+.p {
+    max-width: 520px;
+    font-size: 15px;
+    margin-bottom: 32px;
+}
+
+.button {
+    display: inline-block;
+    padding: 14px 32px;
+    background: var(--gray-900);
+    color: var(--white);
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: var(--shadow-md);
+    transition: transform 0.25s var(--ease), background 0.25s var(--ease),
+    box-shadow 0.25s var(--ease);
+}
+
+.button:hover {
+    background: var(--gray-700);
+    transform: translateY(-4px);
+}
+
+.button:active {
+    transform: translateY(0) scale(0.95);
+    box-shadow: var(--shadow-sm);
+}
+
+
+
+
+
+
+
+
+
 
 
 
