@@ -143,13 +143,15 @@ header .logo h1 {
 /* BAGIAN GAMBAR KANAN */
 .hero-image {
     justify-self: center;
-    width: min(100%, 340px);
+    width: min(120%, 310px);
 }
 
 .hero-image img {
     width: 100%;
-    aspect-ratio: 1 / 1;
+    height: 100%;
+    aspect-ratio:  1 / 1;
     object-fit: cover;
+    object-position:  center 10%;
     border-radius: 50%;
     border: 8px solid var(--white);
     background: var(--gray-100);
@@ -249,12 +251,12 @@ header .logo h1 {
 
 .section-title {
     text-align: center;
-    
     font-size: 1.9rem;
 }
 
 .section-description {
     text-align: center;
+    margin-bottom: 50px;
 }
 
 
@@ -269,6 +271,12 @@ header .logo h1 {
     padding: 32px 24px 28px;
     transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease),
     border-color 0.35s var(--ease); 
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
 }
 
 .skill-card img {
@@ -290,7 +298,16 @@ header .logo h1 {
 
 .skill-card:hover img {
     transform: scale(1.1) rotate(-4deg);
-        background: var(--gray-200);  }
+        background: var(--gray-200);  
+}
+
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+
 
 
 
